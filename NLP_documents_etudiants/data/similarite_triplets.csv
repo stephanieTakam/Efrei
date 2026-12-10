@@ -1,0 +1,25 @@
+anchor,positive,negative,id
+Je souhaite annuler mon vol,"Je ne voyagerai finalement pas, supprimez mon billet",Mon vol a été annulé par la compagnie,P01
+Je voudrais supprimer ma réservation,Je renonce à ce déplacement et ne partirai plus,Je voudrais modifier ma réservation,P02
+Merci de décommander mon billet,Je souhaite renoncer au trajet prévu,Merci de me faire parvenir le reçu du billet,P03
+Le départ a été repoussé de trois heures,Notre avion décolle beaucoup plus tard que prévu,Je souhaite repousser mon départ de trois heures,P04
+La compagnie a supprimé mon vol,Le transporteur ne réalise plus la liaison prévue,Je veux supprimer mon vol,P05
+J’ai raté ma correspondance à cause du retard,Le premier trajet est arrivé trop tard pour le second,Je veux changer de correspondance,P06
+Je veux changer la date du billet,Puis-je voyager un autre jour avec ma réservation,Je veux annuler le billet,P07
+Le nom sur mon billet est incorrect,Il faut rectifier l’identité du passager,Le nom sur ma facture est incorrect,P08
+Je souhaite ajouter un passager,Puis-je faire voyager une personne de plus,Je souhaite ajouter une valise,P09
+Je n’ai pas reçu le remboursement,L’argent promis n’est pas revenu sur mon compte,Je n’ai pas reçu le code de connexion,P10
+Quand vais-je récupérer les sommes versées,Quel est le délai de restitution du montant payé,Quand vais-je devoir payer la réservation,P11
+La somme rendue est incomplète,Vous ne m’avez reversé qu’une partie du prix,Vous avez prélevé une somme en double,P12
+Ma carte est refusée,Je ne parviens pas à régler avec mon moyen bancaire,Ma valise est refusée en cabine,P13
+On m’a débité deux fois,Deux prélèvements apparaissent pour un achat,On m’a remboursé deux fois,P14
+La transaction est bloquée,La validation du règlement ne se termine pas,Le compte est bloqué,P15
+Ma valise est perdue,Mes affaires n’ont pas été livrées après le vol,Mon billet est perdu,P16
+Quel est le poids maximal du sac cabine,Combien de kilos puis-je transporter à bord,Quel est le prix maximal du billet,P17
+Mon bagage est cassé,Ma valise est arrivée abîmée,Mon vol est annulé,P18
+J’ai oublié mon mot de passe,Je ne me souviens plus de mes identifiants,J’ai oublié mon bagage,P19
+Je ne peux pas ouvrir mon espace personnel,Impossible de me connecter à mon profil,Je ne peux pas régler mon billet,P20
+Mon code d’authentification ne fonctionne pas,La vérification de mon identité échoue à la connexion,Mon code bancaire est refusé au paiement,P21
+Je voudrais une facture,Merci de transmettre le justificatif comptable,Je voudrais un remboursement,P22
+La facture doit mentionner ma société,Le reçu doit être réédité au nom de mon employeur,Le billet doit mentionner mon nom,P23
+Où télécharger mon reçu,Comment récupérer la preuve de mon achat,Où télécharger ma carte d’embarquement,P24

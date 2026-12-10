@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "etapes": [
+    "valeurs absentes -> ''",
+    "HTML -> texte (HTMLParser)",
+    "Unicode NFC",
+    "espaces normalisés",
+    "références DS\\d{6} -> <REF>"
+  ],
+  "fonctions": [
+    "minimal",
+    "mask_refs"
+  ]
+}
